@@ -2,7 +2,7 @@
 layout: post
 title: "Forex Trading Sessions Explained: Sydney, Tokyo, London and New York"
 description: "When each forex session opens, which pairs move most in each, and why the London and New York overlap matters for gold and EUR/USD."
-date: 2026-12-11 11:00:00 +0200
+date: 2026-12-11 08:00:00 +0200
 author: Dani Diemzy
 tags: [forex sessions, trading hours, gold]
 ---
